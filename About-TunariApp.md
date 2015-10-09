@@ -4,7 +4,7 @@ TunariApp is an application that should help TunariBusiness to manage products a
 
 ## How ca I start working with TunariApp?
 
-Please check the wiki page to set up and start work with TuanriApp right now!: [Set up wiki page(https://github.com/TerVarSoft/TunariApp/wiki/Setting-up-to-start-working-with-TunariApp)]
+Please check the wiki page to set up and start work with TuanriApp right now!: [Set up wiki page](https://github.com/TerVarSoft/TunariApp/wiki/Setting-up-to-start-working-with-TunariApp)]
 
 ## Structure of TunariApp.
 
