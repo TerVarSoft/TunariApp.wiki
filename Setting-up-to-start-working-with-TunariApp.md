@@ -16,6 +16,7 @@ This document is intended to make a brief explanation of how should we start app
 
 **For the server**
 
+* Start mongodb with mongod
 * run npm install in TunariApp/client
 
 **For the client**
@@ -23,4 +24,4 @@ This document is intended to make a brief explanation of how should we start app
 * run npm install in TunariApp/client
 * run bower install in TunariApp/client
 
-Note: Currently it is necessary to run npm install angular-animate after this steps for the client. @alejandrocc will be fixing this.
+Note: Currently it is necessary to run npm install angular-animate in TunariApp/client after this steps. @alejandrocc will be fixing this.
