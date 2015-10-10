@@ -14,6 +14,8 @@ This document is intended to make a brief explanation of how should we start app
 
 ## To Install
 
+**Configure IP**
+
 **For the server**
 
 * Start mongodb with mongod
