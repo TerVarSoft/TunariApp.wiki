@@ -19,7 +19,12 @@ This document is intended to make a brief explanation of how should we start app
 **For the server**
 
 * Start mongodb with mongod
-* run npm install in TunariApp/client
+* run npm install in TunariApp/server
+* run gulp in TuariApp/server
+
+Note: It is posible to see this message:  ![captura de pantalla 2015-10-11 07 57 12](https://cloud.githubusercontent.com/assets/12484932/10416694/c90863fe-6fed-11e5-892a-9c23019c4c8a.png)
+
+To fix this go to this file: TunariApp\server\node_modules\monk\node_modules\mongodb\node_modules\bson\ext\index.js, and change all the lines: bson = require('../build/Release/bson');  for bson = require('../browser_build/bson'); fix the problem. 
 
 **For the client**
 
