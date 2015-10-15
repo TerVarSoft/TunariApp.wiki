@@ -50,4 +50,4 @@ To fix this go to this file: TunariApp\server\node_modules\monk\node_modules\mon
 
 Note1: If bower is not installed run npm install -g bower
 
-Note2: Currently it is necessary to run npm install angular-animate in TunariApp/client after this steps. @alejandrocc will be fixing this.
+Note2: Currently it is necessary to run bower install angular-animate in TunariApp/client after this steps. @alejandrocc will be fixing this.
