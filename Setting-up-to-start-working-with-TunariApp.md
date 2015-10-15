@@ -16,6 +16,10 @@ This document is intended to make a brief explanation of how should we start app
 
 **Configure IP**
 
+Configure IP in the nest files
+
+TunariApp\client\Gruntfile
+
 **For the server**
 
 * Start mongodb with mongod
