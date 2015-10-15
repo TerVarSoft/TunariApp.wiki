@@ -16,9 +16,12 @@ This document is intended to make a brief explanation of how should we start app
 
 **Configure IP**
 
-Configure IP in the nest files
+Configure IP in the next files:
 
-TunariApp\client\Gruntfile
+* TunariApp\client\Gruntfile
+* TunariApp\client\app\scripts\services\serverdata
+* TunariApp\server\\app
+* TunariApp\client\app\scripts\app
 
 **For the server**
 
