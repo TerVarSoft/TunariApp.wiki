@@ -35,6 +35,10 @@ Configure IP in the next files:
 * Start mongodb with mongod
 * run npm install in TunariApp/server
 * if u don't have installed command gulp run npm install gulp
+
+You could see this image if you don't have gulp:
+
+![ImageUrl](https://cloud.githubusercontent.com/assets/15057984/10502689/94d86a76-72bc-11e5-9607-0d8d1b32cefb.jpg)
 * run gulp in TuariApp/server
 
 Note1: If gulp is not installed run npm install -g gulp
