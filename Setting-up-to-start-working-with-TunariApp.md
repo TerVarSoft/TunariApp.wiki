@@ -20,15 +20,7 @@ Configure IP in the next files:
 * TunariApp\client\Gruntfile (hostname: '10.0.0.5')
 * TunariApp\client\app\scripts\services\serverdata  (this.urlImages = "http://10.0.0.5:8000/images/")
 * TunariApp\server\\app (res.setHeader ('Access-Control-Allow-Origin', 'http://10.0.0.5:9000')
-* TunariApp\client\app\scripts\app (res.setHeader('Access-Control-Allow-Origin', 'http://10.0.0.5:9000')
-
-
-Configure IP in the next files:
-
-* TunariApp\client\Gruntfile
-* TunariApp\client\app\scripts\services\serverdata
-* TunariApp\server\\app
-* TunariApp\client\app\scripts\app
+* TunariApp\client\app\scripts\app (RestangularProvider.setBaseUrl('http://10.0.0.5:8000/api'))
 
 **For the server**
 
