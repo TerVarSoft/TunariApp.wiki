@@ -1,8 +1,10 @@
 Elk will help us to present the statistics of our project:
 
+-
+
 ###Download ELK:
 
--
+- You can find last versions here: https://www.elastic.co/products
 
 ###Copy distrubutables:
 
@@ -26,4 +28,6 @@ Elk will help us to present the statistics of our project:
 ###See the results:
 
 - Navigate to localhost:5601
+- Go to settings section, go to objects section and import the file TunariApp/ELK/kibana/dashboards/tunariAppDashboards.json
+- Go to dashboards section, and open any dashboard.
 - Modify products quantities and make sellings to see the statics in kibana
