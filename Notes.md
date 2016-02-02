@@ -1,0 +1,2 @@
+- To build the client run: grunt tvsBuild
+- When running in production and accessing from an external device it is necesary to update the server url in the client to not point to localhost but to the real ip address
