@@ -9,6 +9,7 @@ storage:
 
 Run this command:
 
+"C:\mongodb\bin\mongod.exe" --config "C:\mongodb\mongod.cfg" --install
 
 Info:
 https://docs.mongodb.org/master/tutorial/install-mongodb-on-windows/
