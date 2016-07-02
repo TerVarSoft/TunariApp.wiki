@@ -1,0 +1,1 @@
+This wiki is related to a new feature in the application: Authentication by using jwt.js library.  There is an initial try by using knowledge from some videos from pluralsight.  Need to take a look at that.
