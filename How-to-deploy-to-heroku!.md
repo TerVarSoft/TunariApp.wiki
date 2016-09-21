@@ -14,5 +14,6 @@ Instruccions to deploy TunariApp to heroku:
 5.  With source tree, check the changes made in the servertunari repository
 6. Commit them
 7. git push heroku master.
-8. code should've been published/deployed.
-9. If error check the logs with heroku logs --tail
+8. cmd......heroku open
+9. code should've been published/deployed.
+10. If error check the logs with heroku logs --tail
